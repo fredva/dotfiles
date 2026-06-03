@@ -6,7 +6,6 @@
   "permissions": {
     "defaultMode": "acceptEdits"
   },
-  "model": "opusplan",
   "hooks": {
     "PreToolUse": [
       {
@@ -31,7 +30,10 @@
     "forma-memory@forma-agent-toolkit": true,
     "kiln-setup@kiln-marketplace": true,
     "operating-model@forma-agent-toolkit": true,
-    "productivity@forma-agent-toolkit": true
+    "productivity@forma-agent-toolkit": true,
+    "slack@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true,
+    "evo@evo-hq-evo": true
   },
   "extraKnownMarketplaces": {
     "forma-agent-toolkit": {
@@ -45,8 +47,19 @@
         "source": "git",
         "url": "git@git.autodesk.com:iaas/kiln-marketplace"
       }
+    },
+    "evo-hq-evo": {
+      "source": {
+        "source": "github",
+        "repo": "evo-hq/evo"
+      }
     }
   },
+  "promptSuggestionEnabled": false,
+  "awaySummaryEnabled": false,
   "skipDangerousModePermissionPrompt": true,
+  "theme": "light",
+  "editorMode": "vim",
+  "terminalProgressBarEnabled": false,
   "skipAutoPermissionPrompt": true
 }
