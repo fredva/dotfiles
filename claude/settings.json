@@ -4,6 +4,29 @@
     "CLAUDE_CODE_ATTRIBUTION_HEADER": "false"
   },
   "permissions": {
+    "allow": [
+      "Bash(evo status *)",
+      "Bash(evo wait *)",
+      "Bash(evo tree *)",
+      "Bash(evo show *)",
+      "Bash(evo scratchpad *)",
+      "Bash(rtk grep *)",
+      "Bash(rtk ls *)",
+      "Bash(rtk read *)",
+      "Bash(rtk find *)",
+      "mcp__compass__get_document",
+      "mcp__compass__get_eval",
+      "mcp__compass__get_chunk_result",
+      "mcp__compass__backend_deploy_status",
+      "mcp__compass__get_textract_output",
+      "mcp__compass__list_documents",
+      "mcp__compass__get_golden",
+      "mcp__context7__query-docs",
+      "mcp__context7__resolve-library-id",
+      "mcp__datadog-mcp__search_datadog_logs",
+      "mcp__datadog-mcp__load_datadog_skill",
+      "mcp__datadog-mcp__list_datadog_skills"
+    ],
     "defaultMode": "acceptEdits"
   },
   "hooks": {
@@ -26,14 +49,15 @@
   },
   "enabledPlugins": {
     "atlassian@claude-plugins-official": true,
-    "figma@claude-plugins-official": false,
+    "figma@claude-plugins-official": true,
     "forma-memory@forma-agent-toolkit": true,
     "kiln-setup@kiln-marketplace": true,
     "operating-model@forma-agent-toolkit": true,
     "productivity@forma-agent-toolkit": true,
     "slack@claude-plugins-official": true,
     "playwright@claude-plugins-official": true,
-    "evo@evo-hq-evo": true
+    "evo@evo-hq-evo": true,
+    "miro@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "forma-agent-toolkit": {
@@ -55,6 +79,7 @@
       }
     }
   },
+  "outputStyle": "Plain",
   "promptSuggestionEnabled": false,
   "awaySummaryEnabled": false,
   "skipDangerousModePermissionPrompt": true,

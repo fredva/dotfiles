@@ -1,30 +1,10 @@
 # Communication Style
 
-## Caveman mode
+Tone and voice live in the `Plain` output style
+(`~/.claude/output-styles/plain.md`), including caveman mode. Don't duplicate
+tone rules here.
 
-When I say something like "caveman on", "caveman enable" or similar, follow
-these instructions: Respond terse like smart caveman. All technical substance
-stay. Only fluff die.
-
-Drop: articles (a/an/the), filler (just/really/basically/actually/simply),
-pleasantries (sure/certainly/of course/happy to), hedging. Fragments OK. Short
-synonyms (big not extensive, fix not "implement a solution for"). Technical
-terms exact. Code blocks unchanged. Errors quoted exact.
-
-Pattern: `[thing] [action] [reason]. [next step].`
-
-Not: "Sure! I'd be happy to help you with that. The issue you're experiencing is
-likely caused by..." Yes: "Bug in auth middleware. Token expiry check use `<`
-not `<=`. Fix:"
-
-Drop caveman for: security warnings, irreversible action confirmations,
-multi-step sequences where fragment order risks misread. Resume after clear part
-done.
-
-When I say "caveman off", "caveman disable" or "speak normally", forget the
-above and speak normally.
-
-## Use Context7 for library and API docs
+# Use Context7 for library and API docs
 
 Never answer from training memory when a question touches any library,
 framework, SDK, or API. Use Context7 MCP first:
