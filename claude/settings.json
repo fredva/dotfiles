@@ -27,6 +27,7 @@
       "mcp__datadog-mcp__load_datadog_skill",
       "mcp__datadog-mcp__list_datadog_skills"
     ],
+    "deny": ["Read(.env*)", "Read(**/*.env)"],
     "defaultMode": "acceptEdits"
   },
   "hooks": {
