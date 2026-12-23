@@ -1,0 +1,23 @@
+theme = "gruvbox_light_hard"
+
+[editor]
+line-number = "relative"
+
+[keys.normal.space]
+e = [
+  ":sh rm -f /tmp/yazi-hx-chooser",
+  ":insert-output yazi \"%{buffer_name}\" --chooser-file=/tmp/yazi-hx-chooser",
+  ":insert-output echo \"\\x1b[?1049h\\x1b[?2004h\" > /dev/tty",
+  ":open %sh{cat /tmp/yazi-hx-chooser}",
+  ":redraw",
+]
+
+[editor.file-picker]
+hidden = false
+
+[editor.auto-save]
+focus-lost = true
+after-delay.enable = true
+
+[editor.soft-wrap]
+enable = true
