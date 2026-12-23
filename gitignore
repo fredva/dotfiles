@@ -8,5 +8,6 @@ yarn-error.log
 .ignoreme
 .eslintcache
 .cursor
-.claude
 node_modules
+
+**/.claude/settings.local.json
