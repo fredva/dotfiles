@@ -1,42 +1,20 @@
-# Claude Code - Exclude sensitive session data
-history.jsonl
-projects/
-debug/
-session-env/
-shell-snapshots/
-todos/
-file-history/
-plans/
-paste-cache/
-usage-data/
-sessions/
+# ~/.claude is symlinked here, so Claude Code writes all its runtime state
+# (sessions, caches, plugin installs, telemetry, ...) into this directory.
+# Allowlist: ignore everything, then re-include only hand-written config.
+/*
 
-# Exclude personal config with account info
-.claude.json
-.claude.json.backup.*
+!/.gitignore
+!/CLAUDE.md
+!/settings.json
+!/keybindings.json
+!/agents/
+!/commands/
+!/output-styles/
+!/rules/
+!/skills/
 
-# Exclude ephemeral caches
-stats-cache.json
-statsig/
-cache/
-.claude/
+# Claude Code-managed dirs that appear inside skills/
+/skills/synced/
+/skills/.trash/
 
-# Only commit configuration
-settings.local.json
-
-# Exclude marketplace config which has a timestamp that's being updated all the time
-plugins/known_marketplaces.json
-plugins/install-counts-cache.json
-plugins/installed_plugins.json
-
-# Exclude marketplace content (embedded git repos)
-plugins/marketplaces/
-
-# Stuff
-ide
-telemetry
-tasks
-policy-limits.json
-
-.credentials.json
-mcp-needs-auth-cache.json
+.DS_Store
